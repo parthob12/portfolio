@@ -1,230 +1,161 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Parth Barahate - Portfolio</title>
-    <link rel="stylesheet" href="styles.css" />
-    <link
-      rel="apple-touch-icon"
-      sizes="180x180"
-      href="./apple-touch-icon.png"
-    />
-    <link
-      rel="icon"
-      type="image/png"
-      sizes="32x32"
-      href="./favicon-32x32.png"
-    />
-    <link
-      rel="icon"
-      type="image/png"
-      sizes="16x16"
-      href="./favicon-16x16.png"
-    />
-    <link rel="manifest" href="./site.webmanifest" />
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
-    />
-    <script defer src="script.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
-    <script>
-      (function () {
-        emailjs.init({
-          publicKey: "YOUR_PUBLIC_KEY",
-        });
-      })();
-    </script>
-  </head>
-  <body>
-    <header>
-      <h1 id="header-title"></h1>
-    </header>
-
-    <nav>
-      <ul>
-        <li><a href="#about">About</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#experience">Experience</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-    </nav>
-
-    <section id="about">
-      <h2>About Me</h2>
-      <img src="profile.jpg" alt="Parth Barahate" class="profile-pic" />
-      <p class="about-description">
-        I am a passionate and dedicated software engineer currently pursuing a
-        Master's in Computer Science at California State University, Los
-        Angeles. With a strong background in front & backend development and
-        expertise in technologies like Node.js, Express.js, Docker, Kubernetes,
-        and cloud platforms like Microsoft Azure and AWS, I specialize in
-        building efficient and scalable software solutions. My focus is on
-        creating RESTful APIs, deploying applications, and leveraging automation
-        to improve system performance. Throughout my academic and professional
-        journey, I have developed a strong technical foundation in programming
-        languages such as Python, C++, JavaScript, and web development tools
-        like React.js and Django. I am always eager to explore new technologies
-        and drive innovation through practical, real-world application
-        development. My hands-on experience has been shaped by internships and
-        projects that have sharpened my problem-solving skills and solidified my
-        commitment to continuous learning. Outside of my technical endeavors, I
-        have engaged in creative activities, such as Theatre and playing Musical
-        Instruments, which have further strengthened my ability to work
-        collaboratively and think outside the box.
-      </p>
-    </section>
-
-    <section id="skills">
-      <h2>Technical Skills</h2>
-      <div class="skills-container">
-        <span class="skill">Python</span>
-        <span class="skill">C++</span>
-        <span class="skill">JavaScript</span>
-        <span class="skill">React.js</span>
-        <span class="skill">Node.js</span>
-        <span class="skill">Express.js</span>
-        <span class="skill">Vue.js</span>
-        <span class="skill">Bootstrap</span>
-        <span class="skill">Git</span>
-        <span class="skill">GitHub</span>
-        <span class="skill">MongoDB</span>
-        <span class="skill">SQL</span>
-        <span class="skill">Azure</span>
-        <span class="skill">AWS</span>
-        <span class="skill">Docker</span>
-        <span class="skill">Kubernetes</span>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101215">
+  <meta name="description" content="Parth Barahate, backend software engineer in Pune, India. Experience building APIs, multi-tenant SaaS, event-driven systems, and persona-based AI applications.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Parth Barahate | Backend Engineer">
+  <meta property="og:description" content="Parth Barahate, backend software engineer. Around three years of experience building APIs, SaaS backends, and AI applications.">
+  <title>Parth Barahate | Backend Engineer</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner wrap">
+      <a class="brand" href="#home" aria-label="Parth Barahate, home"><span class="brand-mark">pb<span>.</span></span><span class="brand-name">Parth Barahate</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" hidden><span>Menu</span><span class="menu-icon" aria-hidden="true">☰</span></button>
+      <nav id="main-nav" aria-label="Main navigation"><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+      <a class="header-resume" href="assets/Resume_ParthBarahate.pdf" download>Résumé <span aria-hidden="true">↓</span></a>
+    </div>
+  </header>
+  <main id="main">
+    <section class="intro-section" id="home" aria-labelledby="hero-heading">
+    <div class="hero wrap">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> SOFTWARE ENGINEER · BACKEND DEVELOPMENT</p>
+        <h1 id="hero-heading">Turning product ideas<br><span>into working software.</span></h1>
+        <p class="hero-intro">I’m Parth, a software engineer with around 3 years of experience building backend APIs, multi-tenant SaaS, and AI-powered applications. My work spans Python and Node.js services, database optimization, and cloud deployments.</p>
+        <p class="hero-context">Previously at Our National Conversation and Commous.</p>
+        <div class="hero-actions"><a class="button button-primary" href="#projects">Explore my work <span aria-hidden="true">↗</span></a><a class="button button-secondary" href="assets/Resume_ParthBarahate.pdf" download>Download résumé <span aria-hidden="true">↓</span></a></div>
+        <div class="hero-location"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg><span>Pune, Maharashtra, India <span class="location-divider">/</span> Open to relocate</span></div>
       </div>
+      <figure class="portrait"><div class="portrait-topline"><span>HELLO</span><span aria-hidden="true">↘</span></div><div class="portrait-image"><img src="profile.jpg" alt="Parth Barahate outdoors in the mountains" width="1176" height="1067" fetchpriority="high"><span class="portrait-corner" aria-hidden="true"></span></div><figcaption><span>Parth Barahate<br><strong>Software Engineer</strong></span><a href="https://github.com/parthob12" target="_blank" rel="noopener noreferrer" aria-label="Parth's GitHub profile (opens in a new tab)">GitHub <span aria-hidden="true">↗</span></a></figcaption></figure>
+    </div>
     </section>
-
-    <section id="experience">
-      <h2>Experience</h2>
-      <div class="experience-container"></div>
-    </section>
-
-    <section id="projects">
-      <h2>Projects</h2>
-      <div id="react-projects" class="project-grid"></div>
-    </section>
-
-    <section id="contact">
-      <h2>Let's Connect! 🚀</h2>
-      <div class="contact-container">
-        <div class="contact-info">
-          <p class="contact-message">
-            I'm always excited to hear about new opportunities and
-            collaborations! Whether you have a project in mind or just want to
-            say hello, feel free to reach out.
-          </p>
-          <div class="contact-details">
-            <p>
-              <i class="fas fa-envelope"></i>
-              <a href="mailto:parthbarahate221@gmail.com"
-                >parthbarahate221@gmail.com</a
-              >
-            </p>
-            <p><i class="fas fa-phone"></i> +1 (626) 417-9337</p>
-            <div class="social-links">
-              <a href="https://linkedin.com/in/parthbarahate" target="_blank"
-                ><i class="fab fa-linkedin"></i> LinkedIn</a
-              >
-              <a href="https://github.com/parthob12" target="_blank"
-                ><i class="fab fa-github"></i> GitHub</a
-              >
-            </div>
+    <section class="section wrap" id="experience" aria-labelledby="experience-heading">
+      <div class="section-heading">
+        <div><p class="eyebrow">01 / EXPERIENCE</p><h2 id="experience-heading">Where I’ve worked.</h2></div>
+        <p>Backend development across SaaS,<br class="desktop-break"> news, and AI applications.</p>
+      </div>
+      <article class="experience-row">
+        <div class="experience-meta">
+          <span class="job-index" aria-hidden="true">01</span>
+          <p class="job-date">APR 2025 - AUG 2026</p>
+          <h3>Our National<br>Conversation</h3>
+          <p class="job-role">Software Engineer</p>
+          <p class="job-location">Los Angeles, CA, USA</p>
+        </div>
+        <div class="experience-body">
+          <div class="work-block ai-work">
+            <p class="work-label"><span class="status-dot" aria-hidden="true"></span> BACKEND + APPLIED AI</p>
+            <h4>AI-powered debate & persona platform</h4>
+            <p class="work-summary">I worked on the Python backend for a debate platform with selectable personas, live sessions, and AI-generated summaries. My work covered the request flow through to saved, shareable results.</p>
+            <ul class="work-points">
+              <li>Built asynchronous FastAPI services with MongoDB to manage debate sessions, persona selection, and prompt configuration.</li>
+              <li>Implemented REST endpoints for persona routing, request validation, prompt-template selection, response processing, and summary persistence. These kept responses consistent with the selected persona and debate context.</li>
+              <li>Added Server-Sent Events so summaries appeared incrementally in the frontend. Handled timeouts and errors around long-running generation requests to keep users informed while responses were being produced.</li>
+              <li>Implemented token-based sharing with MongoDB access records and usage tracking, allowing summaries to be opened outside active sessions. Also supported deployment on AWS EC2 and S3.</li>
+            </ul>
+            <div class="ai-flow" aria-label="Persona workflow"><span>Persona</span><b aria-hidden="true">→</b><span>Prompt</span><b aria-hidden="true">→</b><span>Stream</span><b aria-hidden="true">→</b><span>Persist</span><b aria-hidden="true">→</b><span>Share</span></div>
+            <ul class="tags"><li>Python</li><li>FastAPI</li><li>MongoDB</li><li>SSE</li><li>AWS EC2 / S3</li></ul>
+          </div>
+          <div class="work-block">
+            <p class="work-label">CONTENT & DISCOVERY</p>
+            <h4>News & blogging platform</h4>
+            <p class="work-summary">I also worked on ONC’s news and blogging platform, building APIs for article feeds and discovery, and contributing to the React interfaces that used them.</p>
+            <ul class="work-points">
+              <li>Built Node.js and Express APIs in TypeScript for authentication, article feeds, search, user actions, and structured article retrieval.</li>
+              <li>Standardized request validation, pagination, response schemas, and error handling. Feed, search, and user-interaction endpoints followed the same conventions, making frontend integration more predictable.</li>
+              <li>Improved SQL schemas, indexes, migrations, and query patterns for feed and search workflows. This reduced average read latency by <strong>20% under test load</strong>.</li>
+              <li>Contributed reusable React components for article rendering, content aggregation, and state-driven UI. Worked with the team through Agile sprints, debugging, testing, code reviews, and release validation.</li>
+            </ul>
+            <ul class="tags"><li>Node.js</li><li>TypeScript</li><li>Express</li><li>SQL</li><li>React</li></ul>
           </div>
         </div>
-        <form id="contact-form" class="contact-form">
-          <div class="form-group">
-            <label for="name">Name</label>
-            <input type="text" id="name" name="name" required />
+      </article>
+      <article class="experience-row">
+        <div class="experience-meta">
+          <span class="job-index" aria-hidden="true">02</span>
+          <p class="job-date">SEP 2021 - JAN 2023</p>
+          <h3>Commous Inc.</h3>
+          <p class="job-role">Associate Software Engineer</p>
+          <p class="job-location">Pune, Maharashtra, India</p>
+        </div>
+        <div class="experience-body">
+          <div class="work-block">
+            <p class="work-label">MULTI-TENANT SAAS</p>
+            <h4>SMB low-code platform</h4>
+            <p class="work-summary">My work at Commous focused on the backend of a low-code SaaS product for small and medium businesses. Customers shared the platform, with their own data, configuration, and workflows.</p>
+            <ul class="work-points">
+              <li>Built tenant-aware Python/FastAPI services with PostgreSQL and MongoDB. Scoped API access to the relevant tenant and supported per-tenant configuration for customer-specific workflows.</li>
+              <li>Implemented REST endpoints across user, customer, workflow, and configuration modules. This included input validation, authentication middleware, service-layer business rules, and reusable database access patterns.</li>
+              <li>Optimized PostgreSQL queries, MongoDB filters, indexes, and response serialization on frequently used endpoints. Average API response time fell from <strong>180 ms to 45 ms</strong>.</li>
+              <li>Containerized services with Docker and configured environment-specific settings. Improved GitHub Actions pipelines for builds, tests, and releases as part of the team’s deployment workflow.</li>
+            </ul>
+            <ul class="tags"><li>Python</li><li>FastAPI</li><li>PostgreSQL</li><li>MongoDB</li><li>Docker</li><li>GitHub Actions</li></ul>
           </div>
-          <div class="form-group">
-            <label for="email">Email</label>
-            <input type="email" id="email" name="email" required />
-          </div>
-          <div class="form-group">
-            <label for="subject">Subject</label>
-            <input type="text" id="subject" name="subject" required />
-          </div>
-          <div class="form-group">
-            <label for="message">Message</label>
-            <textarea id="message" name="message" required></textarea>
-          </div>
-          <button type="submit" class="submit-btn">
-            Send Message <i class="fas fa-paper-plane"></i>
-          </button>
-        </form>
-      </div>
+        </div>
+      </article>
     </section>
-
-    <footer>
-      <p>&copy; 2025 Parth Barahate. All Rights Reserved.</p>
-    </footer>
-
-    <script>
-      document.addEventListener("DOMContentLoaded", function () {
-        const sections = document.querySelectorAll("section");
-        const observerOptions = {
-          root: null,
-          rootMargin: "0px",
-          threshold: 0.15,
-        };
-
-        const observer = new IntersectionObserver((entries) => {
-          entries.forEach((entry) => {
-            if (entry.isIntersecting) {
-              entry.target.classList.add("visible");
-              observer.unobserve(entry.target);
-            }
-          });
-        }, observerOptions);
-
-        sections.forEach((section) => {
-          section.style.opacity = 0;
-          section.style.transform = "translateY(50px)";
-          observer.observe(section);
-        });
-
-        setTimeout(() => {
-          sections.forEach((section) => {
-            section.style.opacity = 1;
-            section.style.transform = "translateY(0)";
-          });
-        }, 2000);
-      });
-
-      const experienceData = [
-        {
-          title: "ONC",
-          role: "Software Developement Intern (March 2025 - May 2025)",
-          description: [
-            "Developed dynamic frontend interfaces with JavaScript and React.js, optimizing user experience and performance. Worked on backend services using WordPress (PHP) and custom JavaScript to support API integrations and data workflows. Implemented core APIs for authentication, search, and user feed, ensuring secure and efficient data exchange. Integrated SQL databases for user and content management, writing optimized queries for speed and security. Contributed to user authentication flows, including login and session handling, enhancing app security. Collaborated with cross-functional teams in an Agile environment, participating in code reviews, testing, and end-to-end feature delivery.",
-          ],
-        },
-        // ... other experience items ...
-      ];
-
-      experienceData.forEach((exp) => {
-        const card = document.createElement("div");
-        card.classList.add("experience-card");
-
-        const info = `
-            <div class="experience-info">
-                <h3>${exp.title}</h3>
-                <p>${exp.role}</p>
-                <ul>
-                    ${exp.description
-                      .map((item) => `<li>${item}</li>`)
-                      .join("")}
-                </ul>
-            </div>
-        `;
-        card.innerHTML = info;
-        experienceContainer.appendChild(card);
-      });
-    </script>
-  </body>
+    <section class="projects-section" id="projects" aria-labelledby="projects-heading"><div class="wrap section">
+      <div class="section-heading"><div><p class="eyebrow">02 / SELECTED PROJECTS</p><h2 id="projects-heading">Some of my projects.</h2></div><a class="text-link" href="https://github.com/parthob12" target="_blank" rel="noopener noreferrer">More on GitHub <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a></div>
+      <div class="project-toolbar"><div class="project-filters" role="group" aria-label="Filter projects" hidden><button type="button" class="filter-button active" data-filter="all" aria-pressed="true">All work <span>06</span></button><button type="button" class="filter-button" data-filter="backend" aria-pressed="false">Backend systems</button><button type="button" class="filter-button" data-filter="ml" aria-pressed="false">ML & search</button><button type="button" class="filter-button" data-filter="fullstack" aria-pressed="false">Full stack</button></div><p class="project-count" role="status" aria-live="polite" aria-atomic="true">6 projects · pinned on GitHub</p></div>
+      <div class="project-grid"><article class="project-card" data-category="backend">
+      <div class="project-visual visual-01"><div class="flow-visual" aria-label="Event flow: REST API to SQS queue to worker to notification"><span>REST API</span><b aria-hidden="true">→</b><span class="flow-accent">SQS queue</span><b aria-hidden="true">→</b><span>Worker</span><b aria-hidden="true">→</b><span>Notify</span></div><div class="visual-caption"><span>ASYNC DELIVERY</span><span>RETRIES · PROCESSING STATE · METRICS</span></div></div>
+      <div class="project-content"><div class="project-kicker"><span>EVENT-DRIVEN SYSTEMS</span><span>01</span></div>
+      <h3><a href="https://github.com/parthob12/DistNotification-EventProcessing" target="_blank" rel="noopener noreferrer">Distributed Notification &amp; Event Processing<span class="project-arrow" aria-hidden="true">↗</span><span class="sr-only"> (GitHub, opens in a new tab)</span></a></h3>
+      <p>An asynchronous notification platform that separates event ingestion from delivery. A Node.js API feeds AWS SQS workers, with PostgreSQL processing records, Redis duplicate checks, retries, and dead-letter queue support.</p><ul class="tags" aria-label="Technologies"><li>Node.js</li><li>AWS SQS</li><li>PostgreSQL</li><li>Redis</li><li>Docker</li></ul>
+      <details class="engineering-note"><summary>Engineering notes<span aria-hidden="true">+</span></summary><div><h4>What happens after an event arrives</h4><p>Email and webhook providers handle delivery. Processing status and attempt counts are stored in PostgreSQL; completed events are checked in Redis before work is repeated. Separate API and worker metrics expose processing, failure, and duplicate counts. Docker Compose and LocalStack support local development.</p></div></details></div>
+    </article>
+<article class="project-card" data-category="backend">
+      <div class="project-visual visual-02"><div class="tenant-visual" aria-label="Tenant A and Tenant B have separate scoped data access"><div><span class="tenant-dot"></span>Tenant A<span class="tenant-scope">tenant_id: A</span></div><div><span class="tenant-dot second"></span>Tenant B<span class="tenant-scope">tenant_id: B</span></div></div></div>
+      <div class="project-content"><div class="project-kicker"><span>SAAS ARCHITECTURE</span><span>02</span></div>
+      <h3><a href="https://github.com/parthob12/Multi_Tenant_App" target="_blank" rel="noopener noreferrer">Multi-Tenant SaaS Backend<span class="project-arrow" aria-hidden="true">↗</span><span class="sr-only"> (GitHub, opens in a new tab)</span></a></h3>
+      <p>A tenant-aware backend for shared SaaS infrastructure. JWT authentication carries tenant context, PostgreSQL queries scope resource access, and role-based permissions control administrative actions.</p><ul class="tags" aria-label="Technologies"><li>Node.js</li><li>Express</li><li>PostgreSQL</li><li>Redis</li><li>JWT</li></ul>
+      <details class="engineering-note"><summary>Engineering notes<span aria-hidden="true">+</span></summary><div><h4>Tenant data access</h4><p>Tenant-scoped APIs serve users and projects. Redis caching and rate limits use tenant-specific keys, while audit logs record activity for security visibility. Docker Compose provides a local stack with integration tests.</p></div></details></div>
+    </article>
+<article class="project-card" data-category="ml">
+      <div class="project-visual visual-03"><div class="search-visual" aria-label="Search pipeline: query, preprocessing, ranking, and articles"><span class="search-query"><span aria-hidden="true">⌕</span> Query → preprocess → rank</span><div class="rank-line"><span>01</span><i></i></div><div class="rank-line"><span>02</span><i></i></div><div class="rank-line"><span>03</span><i></i></div></div></div>
+      <div class="project-content"><div class="project-kicker"><span>INFORMATION RETRIEVAL</span><span>03</span></div>
+      <h3><a href="https://github.com/parthob12/SearchRankingEngine" target="_blank" rel="noopener noreferrer">Search Ranking Engine<span class="project-arrow" aria-hidden="true">↗</span><span class="sr-only"> (GitHub, opens in a new tab)</span></a></h3>
+      <p>A news search API that turns a query into ranked articles. NLTK preprocessing feeds TF-IDF with cosine similarity and a BM25 alternative, with Precision@K and reciprocal-rank evaluation.</p><ul class="tags" aria-label="Technologies"><li>Python</li><li>FastAPI</li><li>Scikit-learn</li><li>NLTK</li></ul>
+      <details class="engineering-note"><summary>Engineering notes<span aria-hidden="true">+</span></summary><div><h4>How the ranking works</h4><p>The pipeline builds a news dataset and search index, then exposes ranked documents through a FastAPI endpoint. Queries and documents share tokenization, stop-word removal, and stemming. Ranking evaluation is kept separate from API delivery.</p></div></details></div>
+    </article>
+<article class="project-card" data-category="ml">
+      <div class="project-visual visual-04"><div class="anomaly-visual" aria-label="Illustration of typical data points and outliers"><span class="plot-axis">SCORE DISTRIBUTION / CONCEPT</span><div class="points"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="outlier"></i><i class="outlier"></i></div><span class="plot-key"><b></b> Typical patterns <b class="outlier-key"></b> Outliers</span></div></div>
+      <div class="project-content"><div class="project-kicker"><span>MACHINE LEARNING</span><span>04</span></div>
+      <h3><a href="https://github.com/parthob12/AnomalyDetectionSystem" target="_blank" rel="noopener noreferrer">Anomaly Detection System<span class="project-arrow" aria-hidden="true">↗</span><span class="sr-only"> (GitHub, opens in a new tab)</span></a></h3>
+      <p>An unsupervised pipeline for identifying unusual transactions. It combines feature engineering, Isolation Forest scoring, One-Class SVM benchmarking, and threshold tuning before serving predictions through FastAPI.</p><ul class="tags" aria-label="Technologies"><li>Python</li><li>Scikit-learn</li><li>FastAPI</li><li>Docker</li></ul>
+      <details class="engineering-note"><summary>Engineering notes<span aria-hidden="true">+</span></summary><div><h4>Model evaluation and alert thresholds</h4><p>Evaluation uses ROC AUC and precision and recall analysis. Threshold tuning explores how alert volume changes with sensitivity. Isolation Forest is used for deployment scoring; One-Class SVM provides a comparison model.</p></div></details></div>
+    </article>
+<article class="project-card" data-category="fullstack">
+      <div class="project-visual visual-05"><div class="snippet-visual" aria-label="Code snippet application concept"><div><span class="code-dots" aria-hidden="true">● ● ●</span><span>saved-snippets.js</span></div><code><span>const</span> snippet = {<br>&nbsp; language: <em>'javascript'</em>,<br>&nbsp; bookmarked: <em>true</em><br>};</code></div></div>
+      <div class="project-content"><div class="project-kicker"><span>FULL-STACK APPLICATION</span><span>05</span></div>
+      <h3><a href="https://github.com/parthob12/Snippet-Application" target="_blank" rel="noopener noreferrer">Snippet Application<span class="project-arrow" aria-hidden="true">↗</span><span class="sr-only"> (GitHub, opens in a new tab)</span></a></h3>
+      <p>A code-snippet sharing and bookmarking application with user accounts. A Vue frontend connects to an Express API, backed by MongoDB models for users, snippets, and bookmarks.</p><ul class="tags" aria-label="Technologies"><li>Vue.js</li><li>Node.js</li><li>Express</li><li>MongoDB</li><li>JWT</li></ul>
+      <details class="engineering-note"><summary>Engineering notes<span aria-hidden="true">+</span></summary><div><h4>Accounts, snippets, and bookmarks</h4><p>The backend includes registration and login, bcrypt password hashing, JWT authentication, snippet creation and retrieval, language filtering, and bookmark management. The frontend uses Vue Router and Vuetify.</p></div></details></div>
+    </article>
+<article class="project-card" data-category="ml">
+      <div class="project-visual visual-06"><div class="vision-visual" aria-label="Video frame to facial landmarks to eye aspect ratio to alarm"><div class="eye-mark" aria-hidden="true"><svg viewBox="0 0 160 70"><path d="M10 35 Q80 -10 150 35 Q80 80 10 35Z"/><circle cx="80" cy="35" r="17"/><circle cx="10" cy="35" r="3"/><circle cx="47" cy="17" r="3"/><circle cx="113" cy="17" r="3"/><circle cx="150" cy="35" r="3"/><circle cx="113" cy="53" r="3"/><circle cx="47" cy="53" r="3"/></svg></div><span>FRAME → LANDMARKS → EYE RATIO → ALERT</span></div></div>
+      <div class="project-content"><div class="project-kicker"><span>COMPUTER VISION</span><span>06</span></div>
+      <h3><a href="https://github.com/parthob12/DrowsinessDetectionSystem" target="_blank" rel="noopener noreferrer">Driver Drowsiness Detection<span class="project-arrow" aria-hidden="true">↗</span><span class="sr-only"> (GitHub, opens in a new tab)</span></a></h3>
+      <p>A real-time computer vision application that watches for signs of driver fatigue. OpenCV and dlib track facial landmarks and eye aspect ratio, triggering an audible alarm when prolonged eye closure is detected.</p><ul class="tags" aria-label="Technologies"><li>Python</li><li>OpenCV</li><li>dlib</li><li>SciPy</li></ul>
+      <details class="engineering-note"><summary>Engineering notes<span aria-hidden="true">+</span></summary><div><h4>Detecting prolonged eye closure</h4><p>A face detector and landmark predictor locate the eyes in each frame. Eye aspect ratio and closure duration distinguish a short blink from sustained closure, connecting the detection loop to an alarm.</p></div></details></div>
+    </article></div>
+    </div></section>
+    <section class="section wrap about-section" id="about" aria-labelledby="about-heading"><div class="section-heading"><div><p class="eyebrow">03 / ABOUT & TOOLKIT</p><h2 id="about-heading">A bit about me.</h2></div></div>
+      <div class="about-grid"><div class="about-copy"><p class="about-lead">I develop backend features for SaaS, publishing, and AI applications. My work includes tenant-aware APIs, authentication, article feeds and search, persona selection, streamed summaries, and secure sharing.</p><p>I’ve worked on SaaS products, news platforms, and a persona-based debate application. I’ve also contributed to React interfaces, so I’m used to working through features that involve both the frontend and backend.</p><p>My personal projects cover search ranking, anomaly detection, and computer vision. You can find the code and a short explanation of each one above.</p><div class="education"><p class="eyebrow">EDUCATION</p><div><span class="education-year">2025</span><h3>M.S. Computer Science</h3><p>California State University, Los Angeles</p></div><div><span class="education-year">2023</span><h3>B.E. Computer Science</h3><p>University of Pune (SPPU)</p></div></div></div>
+      <div class="toolkit"><div class="toolkit-row"><span class="toolkit-number">01</span><div><h3>Languages</h3><p>Python · TypeScript · JavaScript · Go · C++</p></div></div><div class="toolkit-row"><span class="toolkit-number">02</span><div><h3>Backend & web</h3><p>FastAPI · Node.js · Express · Django · REST APIs · JWT authentication · React · Vue.js</p></div></div><div class="toolkit-row"><span class="toolkit-number">03</span><div><h3>Data & performance</h3><p>PostgreSQL · MongoDB · MySQL · Redis · SQL schema design · Query optimization</p></div></div><div class="toolkit-row"><span class="toolkit-number">04</span><div><h3>Cloud & delivery</h3><p>AWS EC2 · S3 · SQS · Docker · CI/CD · GitHub Actions · Git</p></div></div><div class="toolkit-row"><span class="toolkit-number">05</span><div><h3>Applied AI & retrieval</h3><p>Persona routing · Prompt configuration · SSE streaming · Scikit-learn · NLTK · TF-IDF · BM25 · OpenCV</p></div></div></div></div>
+    </section>
+    <section class="contact-section" id="contact" aria-labelledby="contact-heading"><div class="wrap contact-inner"><div><p class="eyebrow">04 / LET’S CONNECT</p><h2 id="contact-heading">Let’s talk.</h2><p>For backend roles, questions about my projects,<br class="desktop-break"> or a conversation about AI application development, get in touch.</p><a class="contact-email" href="mailto:parthbarahate221@gmail.com">parthbarahate221@gmail.com <span aria-hidden="true">↗</span></a></div><div class="contact-aside"><p class="eyebrow">BASED IN</p><p>Pune, Maharashtra, India<br><span>Open to relocate</span></p><a class="phone-link" href="tel:+919146526579">+91 9146526579</a><div class="contact-socials"><a href="https://www.linkedin.com/in/parthbarahate/" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a><a href="https://github.com/parthob12" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a><a href="assets/Resume_ParthBarahate.pdf" download>Résumé <span aria-hidden="true">↓</span></a></div></div></div></section>
+  </main>
+  <footer class="wrap site-footer"><p>© <span id="year">2027</span> Parth Barahate</p><span>Thanks for stopping by.</span><a href="#home">Back to top <span aria-hidden="true">↑</span></a></footer>
+</body>
 </html>
